@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindaye B Defaru | Portfolio</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 20px auto;
+            display: block;
+            border: 4px solid white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-pic:hover {
+            transform: scale(1.05);
+        }
+
+        /* Navigation */
+        nav {
+            background: #34495e;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 5px 15px;
+            font-weight: bold;
+            padding: 8px 12px;
+            transition: background 0.3s, color 0.3s;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background: #0077cc;
+            color: white;
+        }
+
+        /* Sections */
+        section {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        section h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #0077cc;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Buttons */
+        a.button {
+            display: inline-block;
+            padding: 10px 18px;
+            margin: 10px 5px 0 0;
+            background: #0077cc;
+            color: white;
+            border-radius: 6px;
+            transition: background 0.3s;
+        }
+
+        a.button:hover {
+            background: #005fa3;
+        }
+
+        /* Social Links */
+        .social-links a {
+            margin: 0 10px;
+            color: #0077cc;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #005fa3;
+        }
+
+        /* Skills Cards */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: start;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill-card {
+            flex: 1 1 150px;
+            background: #0077cc;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .skill-card:hover {
+            background: #005fa3;
+            transform: translateY(-5px);
+        }
+
+        /* Contact Form */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            width: 100%;
+            font-size: 1em;
+        }
+
+        .contact-form button {
+            padding: 12px;
+            background: #0077cc;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .contact-form button:hover {
+            background: #005fa3;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            nav a {
+                margin: 5px 8px;
+            }
+            .skills-container {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Mindaye B Defaru</h1>
+        <p>Electromechanical Engineer | Robotics & Automation Enthusiast</p>
+        <img src="Mindaye B Defaru.jpg" alt="Mindaye B Defaru" class="profile-pic">
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#bio">Bio</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#skills">Skills</a>
+        <a href="#elevator">Elevator Pitch</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Bio Section -->
+    <section id="bio">
+        <h2>Bio</h2>
+        <p>Hello! I’m <strong>Mindaye B Defaru</strong>, an electromechanical engineer passionate about robotics, automation, and embedded systems. My work transforms innovative ideas into practical solutions for healthcare, agriculture, and technology, creating meaningful impact in communities.</p>
+        <p>My professional journey involves designing and prototyping systems that improve efficiency and sustainability. I am committed to inspiring and mentoring emerging engineers while building scalable, socially-driven robotics solutions that empower local communities.</p>
+        <p>Fun fact: I enjoy experimenting with robotics prototypes, discovering creative solutions through hands-on innovation.</p>
+        <div class="social-links">
+            <a href="https://linkedin.com/in/mindaye-bogale-91b1ab229" target="_blank">LinkedIn</a>
+            <a href="https://github.com/FirankisonB" target="_blank">GitHub</a>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <h2>Portfolio</h2>
+        <ul>
+            <li><a href="https://www.youtube.com/" target="_blank" class="button">Team Project Video</a></li>
+            <li><a href="phase2-project.pdf" target="_blank" class="button">Project Slide Deck (PDF)</a></li>
+        </ul>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <p>Core competencies developed through hands-on engineering and collaborative projects:</p>
+        <div class="skills-container">
+            <div class="skill-card">Robotics Design</div>
+            <div class="skill-card">Automation Systems</div>
+            <div class="skill-card">Embedded Systems</div>
+            <div class="skill-card">SolidWorks & CAD</div>
+            <div class="skill-card">Problem Solving</div>
+            <div class="skill-card">Project Management</div>
+            <div class="skill-card">Collaboration</div>
+            <div class="skill-card">Innovation & Prototyping</div>
+            <div class="skill-card">Healthcare Solutions</div>
+            <div class="skill-card">Agricultural Solutions</div>
+        </div>
+    </section>
+
+    <!-- Elevator Pitch Section -->
+    <section id="elevator">
+        <h2>Elevator Pitch</h2>
+        <p>Specializing in robotics and automation, I design innovative systems that address real-world challenges in healthcare, agriculture, and technology. Through hands-on engineering and problem-solving, I create solutions that improve efficiency, sustainability, and community impact.</p>
+        <p>My goal is to lead projects that integrate automation and smart systems into practical applications, mentor the next generation of engineers, and develop scalable solutions that empower communities to thrive.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>If you want to collaborate, discuss projects, or just say hello, feel free to reach out using the form below:</p>
+        <form class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Mindaye B Defaru. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
